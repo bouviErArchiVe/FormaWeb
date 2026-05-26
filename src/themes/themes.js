@@ -1,39 +1,34 @@
-import atelier from "../assets/logos/Atelier.png";
-import horizon from "../assets/logos/Horizon.png";
-import structure from "../assets/logos/Structure.png";
-import reverie from "../assets/logos/Reverie.png";
-import lumiere from "../assets/logos/Lumiere.png";
-import flux from "../assets/logos/Flux.png";
+const logo = "https://dummyimage.com/300x300/ffffff/000000.png&text=FORMA";
 
 export const themes = [
   {
     name: "Atelier",
-    description: "Minimal editorial workspace.",
-    logo: atelier,
+    description: "Warm material studio atmosphere.",
+    logo,
   },
   {
     name: "Horizon",
-    description: "Spatial cinematic navigation.",
-    logo: horizon,
+    description: "Spatial cinematic environment.",
+    logo,
+  },
+  {
+    name: "Esquisse",
+    description: "Energetic sketch workflow.",
+    logo,
   },
   {
     name: "Structure",
-    description: "Blueprint precision interface.",
-    logo: structure,
+    description: "Architectural precision system.",
+    logo,
   },
   {
-    name: "Reverie",
-    description: "Atmospheric presentation mode.",
-    logo: reverie,
-  },
-  {
-    name: "Lumiere",
-    description: "Soft premium lighting system.",
-    logo: lumiere,
+    name: "Lumière",
+    description: "Soft glowing emotional interface.",
+    logo,
   },
   {
     name: "Flux",
-    description: "Dynamic motion interactions.",
-    logo: flux,
+    description: "Dynamic immersive movement.",
+    logo,
   },
 ];

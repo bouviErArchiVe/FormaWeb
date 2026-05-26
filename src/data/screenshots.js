@@ -1,18 +1,16 @@
-import canvas from "../assets/screenshots/canvas.png";
-import moodboard from "../assets/screenshots/moodboard.png";
-import references from "../assets/screenshots/references.png";
+const shot = "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?q=80&w=1200&auto=format&fit=crop";
 
 export const screenshots = [
   {
-    title: "Canvas",
-    image: canvas,
+    title: "Architectural Canvas",
+    image: shot,
   },
   {
-    title: "Moodboard",
-    image: moodboard,
+    title: "Moodboard System",
+    image: shot,
   },
   {
-    title: "References",
-    image: references,
+    title: "Spatial References",
+    image: shot,
   },
 ];
