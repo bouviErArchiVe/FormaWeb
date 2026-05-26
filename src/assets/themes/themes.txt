@@ -1,0 +1,8 @@
+FORMA THEMES
+
+Graphite
+Aurora
+Blueprint
+Studio
+
+Use these palettes for dynamic glow + UI switching.
